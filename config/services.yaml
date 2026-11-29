@@ -11,6 +11,8 @@ parameters:
     app.hide_empty_pools: '%env(bool:APP_HIDE_EMPTY_POOLS)%'
     app.language: 'en_US'
     app.debug: '%kernel.debug%'
+    app.name: '%env(string:APP_NAME)%'
+    app.version: '%env(string:APP_VERSION)%'
 services:
     # default configuration for services in *this* file
     _defaults:

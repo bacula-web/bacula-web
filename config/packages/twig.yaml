@@ -5,6 +5,8 @@ twig:
     globals:
         app_datetime_format: '%app.datetime_format%'
         app_datetime_format_short: '%app.datetime_format_short%'
+        app_name: '%app.name%'
+        app_version: '%app.version%'
 
 when@test:
     twig:
