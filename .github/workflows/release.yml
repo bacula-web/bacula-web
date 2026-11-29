@@ -3,7 +3,7 @@ name: release
 on:
   push:
     branches:
-      - '10.x'
+      - '11.x'
 
 permissions:
   contents: write
