@@ -161,7 +161,13 @@ class Job
      */
     public function getLevel(): string
     {
-        return $this::JOB_LEVELS[$this->level];
+        $level = trim($this->level);
+
+        if ($level === '') {
+            return 'None';
+        }
+
+        return self::JOB_LEVELS[$level] ?? 'Unknown';
     }
 
     /**
