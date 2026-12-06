@@ -191,14 +191,8 @@
                                 </td>
                                 <td>{{ job.type }}</td>
                                 <td>{{ job.scheduledTime|date(app_datetime_format) }}</td>
-                                {#
-                                    THIS IS HOW YOU MUST HANDLE null DateTime
-                                    Look at https://twig.symfony.com/doc/3.x/filters/date.html
-                                #}
                                 <td>{{ job.starttime is empty ? 'n/a' : job.starttime|date(app_datetime_format) }}</td>
-                                {# <td>{{ job.starttime|date(app_datetime_format)|default('n/a') }}</td> #}
                                 <td>{{ job.endtime is empty ? 'n/a' : job.endtime|date(app_datetime_format) }}</td>
-                                {# <td>{{ job.endtime|date(app_datetime_format)|default('n/a') }}</td> #}
                                 <td>{{ job.elapsedTime|default('n/a') }}</td>
                                 <td>{{ job.level }}</td>
                                 <td class="text-right">{{ transform_bytes(job.jobbytes) }}</td>
