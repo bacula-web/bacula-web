@@ -13,10 +13,10 @@
             <div class="card-body">
                 <form method="post" action="{{ url_for('backupjob') }}" class="form-inline">
                     <!-- Backup job name -->
-                    <div class="form-group">
-                        <label for="backupjobname">{{ 'Backup job name'|trans }}</label>
 
-                        <select class="form-control input-sm {{ validation_errors.backupjob_name ? 'is-invalid' : ' ' }}" name="backupjob_name">
+                    <div class="mb-3">
+                        <label class="form-label" for="backupjobname">{{ 'Backup job name'|trans }}</label>
+                        <select class="form-control input-sm {{ validation_errors.backupjob_name ? 'is-invalid' : ' ' }}" name="backupjob_name" id="backupjobname">
                             {% for job in jobs_list %}
                                 <option value="{{ job }}"
                                         {% if job == selected_jobname %}selected{% endif %}>
@@ -27,15 +27,19 @@
                             {{ validation_errors.backupjob_name|first }}
                         </div>
                     </div>
+
                     <!-- Period -->
-                    <select class="form-control input-sm {{ validation_errors.period ? 'is-invalid' : ' ' }}" name="period">
-                        {% for period,label in periods_list %}
-                            <option value="{{ period }}"
-                                    {% if period == selected_period %}selected{% endif %}>{{ label }}</option>
-                        {% endfor %}
-                    </select>
-                    <div class="invalid-feedback">
-                        {{ validation_errors.period|first }}
+                    <div class="mb-3">
+                        <label class="form-label" for="period">{{ 'Period'|trans }}</label>
+                        <select class="form-control input-sm {{ validation_errors.period ? 'is-invalid' : ' ' }}" name="period" id="period">
+                            {% for period,label in periods_list %}
+                                <option value="{{ period }}"
+                                        {% if period == selected_period %}selected{% endif %}>{{ label }}</option>
+                            {% endfor %}
+                        </select>
+                        <div class="invalid-feedback">
+                            {{ validation_errors.period|first }}
+                        </div>
                     </div>
 
                     <!-- Submit button -->
