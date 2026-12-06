@@ -30,7 +30,6 @@ use Core\Exception\ValidationException;
 use Core\Graph\Chart;
 use Core\Utils\CUtils;
 use Core\Utils\DateTimeUtil;
-use Core\Helpers\Sanitizer;
 use DateTimeImmutable;
 use Exception;
 use Psr\Http\Message\ResponseInterface;
@@ -75,23 +74,12 @@ class BackupJobController extends AbstractController
         $tplData['jobs_list'] = $jobslist;
 
         $postData = $request->getParsedBody();
-        $requestData = $request->getQueryParams();
 
-        // Check backup job name from $_POST request
         $backupjob_name = null;
 
-        /**
-         * TODO: check if request is only POST
-         */
+        // Validate backup job name from $_POST request
         if ($request->getMethod() === 'POST') {
             $backupjob_name = $postData['backupjob_name'];
-        } elseif ($request->getMethod() === 'GET') {
-            if (isset($requestData['backupjob_name'])) {
-                $backupjob_name = $requestData['backupjob_name'];
-            }
-        }
-
-        if ($request->getMethod() === 'POST') {
             $validator = (new Validator($request->getParsedBody(), ['backupjob_name', 'period']))
                 ->rule('in', 'backupjob_name', $jobslist)->message('Invalid job name')
                 ->rule('in', 'period', array_keys($tplData['periods_list']))->message('Invalid period');
@@ -99,7 +87,7 @@ class BackupJobController extends AbstractController
                 throw new ValidationException($validator->errors());
             }
         }
-        
+
         $where = [];
 
         if ($backupjob_name == null) {
