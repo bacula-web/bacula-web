@@ -93,7 +93,13 @@ If you discover a security issue, see [SECURITY.md](SECURITY.md)
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=bacula-web/bacula-web&type=date&legend=top-left)](https://www.star-history.com/#bacula-web/bacula-web&type=date&legend=top-left)
+<a href="https://www.star-history.com/?type=date&legend=top-left&repos=bacula-web%2Fbacula-web">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=bacula-web/bacula-web&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=bacula-web/bacula-web&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=bacula-web/bacula-web&type=date&legend=top-left" />
+ </picture>
+</a>
 
 ## Support the project
 
