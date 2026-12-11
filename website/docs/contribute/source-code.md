@@ -12,7 +12,7 @@ The usual steps are
 
 * Open an issue on [GitHub](https://github.com/bacula-web/bacula-web/issues) (mandatory)
 * Fork the project into your GitHub account
-* Clone the forked dev-9.x branch from your account
+* Clone the forked 10.x git branch from your account
 
   ```shell
   git clone git@github.com:<account-name>/bacula-web.git -b 10.x
