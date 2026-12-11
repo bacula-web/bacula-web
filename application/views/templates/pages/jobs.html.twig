@@ -186,7 +186,8 @@
                                             {{ csrf|raw }}
                                         </form>
                                     {% else %}
-                                        {{ job.name }}
+                                        <a href="{{ base_path() }}/joblog/{{ job.id }}"
+                                           title="{{ 'Show job logs'|trans }}">{{ job.name }}</a>
                                     {% endif %}
                                 </td>
                                 <td>{{ job.type }}</td>
