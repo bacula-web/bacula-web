@@ -1,5 +1,22 @@
 # Changelog
 
+## [10.1.0](https://github.com/bacula-web/bacula-web/compare/v10.0.3...v10.1.0) (2026-12-11)
+
+
+### 🐛 Bug Fixes
+
+* bump netbot/carbon ([de6d4c8](https://github.com/bacula-web/bacula-web/commit/de6d4c860eafaeee28af93cf640a8c2590d8901d))
+* display names for non-backup jobs ([#344](https://github.com/bacula-web/bacula-web/issues/344)) ([b0c8c38](https://github.com/bacula-web/bacula-web/commit/b0c8c383f4ce9421bca01ed052203cd7b2b3e122))
+* **docs:** typo in contributor guide ([accb439](https://github.com/bacula-web/bacula-web/commit/accb439e6224d6801b1c614ed0e7bef6b61e21b3))
+* handle empty and unknown job levels ([#345](https://github.com/bacula-web/bacula-web/issues/345)) ([b480d6f](https://github.com/bacula-web/bacula-web/commit/b480d6fc9e2ceb30d4c64377b0f11afad30136f6))
+* missing id to form fields ([02c489f](https://github.com/bacula-web/bacula-web/commit/02c489f71ad05bb1040b67b592cecc72f376cbd7))
+* missing label for period select ([05cfb0d](https://github.com/bacula-web/bacula-web/commit/05cfb0de8117c6553a468eaecfc5b22f32c004d0))
+
+
+### 🚀 Features
+
+* link non-backup job names to job logs ([#351](https://github.com/bacula-web/bacula-web/issues/351)) ([c11ef6d](https://github.com/bacula-web/bacula-web/commit/c11ef6d83d46ad154fdd50e507772a99304d0629))
+
 ## [10.0.3](https://github.com/bacula-web/bacula-web/compare/v10.0.2...v10.0.3) (2026-11-26)
 
 
