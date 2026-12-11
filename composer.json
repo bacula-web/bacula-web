@@ -72,7 +72,7 @@
     "nesbot/carbon": "^3",
     "doctrine/orm": "^3",
     "doctrine/dbal": "^3.0",
-    "symfony/cache": "^6.0",
+    "symfony/cache": "^6.4",
     "php-di/slim-bridge": "^3.4"
   },
   "require-dev": {
