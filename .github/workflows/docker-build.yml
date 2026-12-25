@@ -32,6 +32,9 @@ jobs:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
+      - name: Set image tag
+        run: echo "IMAGE_TAG=nightly-${GITHUB_REF_NAME//\//-}" >> "$GITHUB_ENV"
+
       - name: Build and push
         uses: docker/build-push-action@v6
         with:
@@ -40,4 +43,4 @@ jobs:
           no-cache: true
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: baculaweb/bacula-web:nightly-${{ github.ref_name }}
+          tags: baculaweb/bacula-web:${{ env.IMAGE_TAG }}
