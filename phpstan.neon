@@ -1,18 +1,21 @@
 parameters:
-	level: 6
-	paths:
-		- core
-		- application
-		- public/index.php
-		- bwc
-	scanFiles:
-	    - core/bootstrap.php
-	dynamicConstantNames:
-	    - BW_ROOT
-	reportUnmatchedIgnoredErrors: false
-	ignoreErrors:
-		- identifier: property.onlyRead
-		- identifier: missingType.generics
-		- identifier: constant.notFound
-	phpVersion: 80000
-	errorFormat: github
+    level: 6
+    paths:
+        - core
+        - application
+        - public/index.php
+        - bwc
+    excludePaths:
+        - application/views/cache/*
+        - website/*
+    scanFiles:
+        - core/bootstrap.php
+    dynamicConstantNames:
+        - BW_ROOT
+    reportUnmatchedIgnoredErrors: false
+    ignoreErrors:
+        - identifier: property.onlyRead
+        - identifier: missingType.generics
+        - identifier: constant.notFound
+    phpVersion: 80000
+    errorFormat: github
