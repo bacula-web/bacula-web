@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.1.1](https://github.com/bacula-web/bacula-web/compare/v10.1.0...v10.1.1) (2026-12-25)
+
+
+### 🐛 Bug Fixes
+
+* php docker image tag to fix security issues ([#355](https://github.com/bacula-web/bacula-web/issues/355)) ([cd7d6aa](https://github.com/bacula-web/bacula-web/commit/cd7d6aabc8a2376e956cf32fd558537943a1fd4a))
+
 ## [10.1.0](https://github.com/bacula-web/bacula-web/compare/v10.0.3...v10.1.0) (2026-12-11)
 
 
