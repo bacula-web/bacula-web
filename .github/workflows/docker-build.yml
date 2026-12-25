@@ -9,6 +9,11 @@ on:
       - 'website/**'
       - 'docs/**'
     branches:
+      - chore/**
+      - feat/**
+      - fix/**
+      - refactor/**
+      - dev-**
       - '10.x'
 
 jobs:
